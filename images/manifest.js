@@ -1,0 +1,1 @@
+window.MH_IMAGES = {};
